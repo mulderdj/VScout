@@ -1,0 +1,26 @@
+# Secrets & local config
+.env
+local.properties
+debug.keystore
+debug.keystore.base64
+
+# Android / Gradle build outputs
+.gradle/
+build/
+app/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+.idea/
+*.iml
+captures/
+.cxx/
+
+# Local probe & database files
+/data/
+*.db
+*.db-*
+/out/
+out/
+probe*.txt

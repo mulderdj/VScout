@@ -1,0 +1,6 @@
+{
+  "name": "Vinted Scout",
+  "description": "Android Vinted bargain scout with local Room index, going-rate & bargain scoring, AIMD rate limiter, endpoint probe, native Android notifications, and in-app settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

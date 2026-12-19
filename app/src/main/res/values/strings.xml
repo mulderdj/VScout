@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vinted Scout</string>
+    <string name="nav_scout">Scout</string>
+    <string name="nav_check">Check</string>
+    <string name="nav_status">Status</string>
+    <string name="nav_tokens">Tokens</string>
+
+    <string name="scout_subtitle">Local index &amp; rate-limited bargain finder</string>
+    <string name="search_hint">Search title or brand (e.g. jean 128)</string>
+    <string name="brand_filter_hint">Brand</string>
+    <string name="size_filter_hint">Size</string>
+    <string name="max_price_hint">Max €</string>
+    <string name="live_mode_label">Live</string>
+    <string name="index_mode_label">Index</string>
+    <string name="action_search">Search</string>
+    <string name="action_load_sample">Load Sample Data</string>
+    <string name="empty_index_title">Your local index is ready</string>
+    <string name="empty_index_body">Search cached listings for free, switch to Live mode for a rate-limited Vinted lookup, or load the bundled fixture to explore bargain scores.</string>
+
+    <string name="check_title">Check Listing</string>
+    <string name="check_subtitle">Verify availability, price history &amp; going rate</string>
+    <string name="check_input_hint">Vinted item URL or numeric ID</string>
+    <string name="action_check_live">Check Live</string>
+    <string name="action_send_alert">Notify Me</string>
+    <string name="action_open_vinted">Open on Vinted</string>
+
+    <string name="status_title">Scout Status</string>
+    <string name="status_subtitle">AIMD rate limiter, index stats &amp; endpoint probe</string>
+    <string name="action_run_probe">Run 6-Step Safe Probe</string>
+    <string name="action_copy_report">Copy Redacted Report</string>
+
+    <string name="tokens_title">Tokens &amp; Config</string>
+    <string name="tokens_subtitle">Device alerts, optional tokens &amp; scout settings stored locally</string>
+    <string name="action_save_tokens">Save Changes</string>
+    <string name="action_test_notification">Send Test Notification</string>
+    <string name="action_reset_defaults">Reset Defaults</string>
+    <string name="action_clear_cookies">Clear Session Cookies</string>
+    <string name="action_generate_token">Generate</string>
+    <string name="action_copy">Copy</string>
+    <string name="tokens_security_note">Stored locally in on-device Preferences DataStore. Vinted traffic remains strictly anonymous — never enter Vinted account credentials.</string>
+</resources>

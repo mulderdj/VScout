@@ -1,0 +1,5 @@
+{"items":[
+ {"id":1001,"title":"Jean droit 128","price":{"amount":"6.0","currency_code":"EUR"},"total_item_price":{"amount":"7.05","currency_code":"EUR"},"service_fee":{"amount":"1.05","currency_code":"EUR"},"brand_title":"Zara","brand_id":12,"catalog_id":1194,"size_title":"8 ans / 128 cm","size_id":1500,"status":"Très bon état","url":"https://www.vinted.fr/items/1001-jean-droit","photo":{"url":"https://img/1.jpg"},"favourite_count":3,"user":{"id":55,"login":"anna"}},
+ {"id":1002,"title":"Pantalon de pluie 128","price":"9.00","brand_title":"Decathlon","catalog_id":1194,"size_title":"8 ans / 128 cm","status":"Neuf sans étiquette","user":{"id":55,"login":"anna"}},
+ {"id":1003,"title":"Jean slim 128","price":"4.50","brand_title":"Zara","catalog_id":1194,"size_title":"8 ans / 128 cm","status":"Bon état","user":{"id":77,"login":"bob"}}
+],"pagination":{"current_page":1,"total_pages":3}}
